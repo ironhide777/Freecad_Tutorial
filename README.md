@@ -23,7 +23,7 @@ Anyone interested in learning, contributing, or supporting this effort is warmly
 
 ## Learning path: basic to advanced
 
-1. **Part 1 — Beginner:** `Workbook.odt` — CAD from zero: the screen, simple shapes, sketches, pad and pocket, fun projects, exporting for 3D printing. (Contribute with LibreOffice.)
+1. **Part 1 — Beginner:** `Workbook.odt` ([read as PDF](Workbook.pdf)) — CAD from zero: the screen, simple shapes, sketches, pad and pocket, fun projects, exporting for 3D printing. (Contribute with LibreOffice.)
 2. **Part 2 — Engineer Track:** [`engineer-track/`](engineer-track/README.md) — real engineering in FreeCAD, documented step by step while learning:
    - M1 Parametric modelling and design tables
    - M2 Assemblies, drawings and GD&T
