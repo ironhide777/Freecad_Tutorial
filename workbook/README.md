@@ -9,4 +9,4 @@
   ```
 - Editing in LibreOffice is still welcome; mention it in your pull request so the source can be updated too.
 
-Progress: Chapters 1, 2, 4 and 5 complete. Chapter 3 screenshots done (text pending); Chapters 6–8 screenshots made, text pending.
+Progress: all 8 chapters written (FreeCAD 1.1.4), 241 pictures, about 150 pages.
