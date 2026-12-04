@@ -17,7 +17,7 @@ Every milestone ends with a publishable project: model files (`.FCStd` + `.step`
 |---|-----------|-------|---------|-------------|--------|
 | M1 | Setup + Sketcher + Part Design + parameters | 1–2 | ASME B16.5 weld-neck flange family driven by a table | Parametric design intent | In progress |
 | M2 | Assembly + TechDraw + GD&T | 3 | [Gate valve assembly, drawing pack, BOM](M2-assembly-techdraw-gdt/README.md) | Documentation, ASME Y14.5 | Planned |
-| M3 | Tolerance stack-up | 4 | Stem/bonnet stack-up: worst case, RSS, Monte Carlo in Python | Stack-up analysis | — |
+| M3 | Tolerance stack-up | 4 | [Valve stack-ups: worst case, RSS, Monte Carlo in Python](M3-tolerance-stack-up/README.md) | Stack-up analysis | Planned |
 | M4 | FEA (FEM workbench, CalculiX) | 5–6 | Pressure vessel nozzle, SCARA arm link, heatsink | FEA with verification | — |
 | M5 | CFD (CfdOF + OpenFOAM) | 7–8 | Valve Cv study, EV battery cold plate | CFD for design decisions | — |
 | M6 | Multibody motion | 9 | SCARA arm reach and torque study | Mechanisms, robotics | — |
