@@ -1,0 +1,29 @@
+alias,value,unit,group,source
+NPS,2,,general,design choice
+bore_d,50,mm,body,PLACEHOLDER - set from your valve spec (full bore)
+ftf,200,mm,body,PLACEHOLDER - face-to-face from your licensed ASME B16.10
+fl_od,160,mm,end flange,PLACEHOLDER - from M1 table row (O)
+fl_t,20,mm,end flange,PLACEHOLDER - from M1 table row (C)
+rf_d,92,mm,end flange,PLACEHOLDER - from M1 table row (R)
+rf_h,2,mm,end flange,PLACEHOLDER - from M1 table row (RF height)
+bc_d,125,mm,end flange,PLACEHOLDER - from M1 table row (W)
+bh_d,18,mm,end flange,PLACEHOLDER - from M1 table row (bolt hole)
+bh_n,4,,end flange,PLACEHOLDER - from M1 table row (bolt count)
+hub_od,80,mm,body,design choice
+wall_t,8,mm,body,PLACEHOLDER - min wall from your licensed ASME B16.34
+ch_w,70,mm,body,design choice - chamber width along flow (X)
+ch_l,110,mm,body,design choice - chamber length across flow (Y)
+ch_h,120,mm,body,design choice - chamber height from bore axis to bonnet face
+bf_od,170,mm,bonnet joint,design choice - bonnet flange OD
+bf_t,18,mm,bonnet joint,design choice
+bbc_d,145,mm,bonnet joint,design choice - bonnet bolt circle
+bbh_d,14,mm,bonnet joint,design choice
+bbh_n,6,,bonnet joint,design choice
+gasket_t,3,mm,bonnet joint,design choice
+wedge_ang,5,deg,wedge,design choice - seat half-angle
+stem_d,20,mm,stem,design choice
+stem_pitch,4,mm,stem,design choice - Acme/trapezoidal lead
+stroke,55,mm,stem,= bore_d + clearance; check in M3
+sb_d,36,mm,bonnet,design choice - stuffing box bore
+sb_depth,40,mm,bonnet,design choice - packing depth
+bonnet_h,140,mm,bonnet,design choice - bonnet face to top of stuffing box
