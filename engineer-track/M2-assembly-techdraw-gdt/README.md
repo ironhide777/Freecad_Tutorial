@@ -42,6 +42,7 @@ Drive the key sizes (bore, flange OD, face-to-face, stem Ø, stroke) from a **Sp
 ## Day plan (≈ 6 sessions)
 
 ### Day 1 — Parts and skeleton
+Full step-by-step guide: [day1-parts-and-skeleton.md](day1-parts-and-skeleton.md)
 - Spreadsheet `valve-params` with aliases; import CSV placeholders.
 - Model the Body and Bonnet. Put a datum/LCS at the stem axis and the flange faces; these become the joint references (like Creo's skeleton or Inventor's derived part).
 - *Creo/Inventor map:* Spreadsheet aliases ≈ Creo Relations/Parameters ≈ Inventor Parameters (fx).
