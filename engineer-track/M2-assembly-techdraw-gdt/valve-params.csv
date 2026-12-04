@@ -27,3 +27,10 @@ stroke,55,mm,stem,= bore_d + clearance; check in M3
 sb_d,36,mm,bonnet,design choice - stuffing box bore
 sb_depth,40,mm,bonnet,design choice - packing depth
 bonnet_h,140,mm,bonnet,design choice - bonnet face to top of stuffing box
+wedge_t,22,mm,wedge,design choice - wedge thickness at bore centre
+wedge_d,=bore_d + 16 mm,,wedge,design choice - wedge disc diameter
+stem_head_d,30,mm,stem,design choice - T-head that sits in the wedge slot
+stem_head_t,8,mm,stem,design choice
+stem_l,=ch_h + gasket_t + bonnet_h + stroke + 60 mm,,stem,derived - enough length above the bonnet at full open
+hw_d,160,mm,handwheel,design choice
+gland_l,20,mm,gland,design choice - follower spigot length into stuffing box

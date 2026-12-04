@@ -36,11 +36,13 @@ S3 brings in GD&T: convert the position tolerance to an equivalent ± radial val
 ## Day plan (≈ 5 sessions)
 
 ### Day 1 — Theory refresh + loop diagrams
+Full step-by-step guide: [day1-loop-diagrams.md](day1-loop-diagrams.md)
 - 1D vector loop: pick the gap, choose a positive direction, list each dimension with sign (+/−), nominal and ± tolerance. Convert unequal limits to mean ± equal bilateral first.
 - Draw the loop over a TechDraw section view of the GA (screenshot + arrows). Save it as `stacks/S1-loop.png`, etc.
 - Fill `stacks/S1.csv`: `name, sign, nominal, tol_plus, tol_minus, distribution, cpk`.
 
 ### Day 2 — Worst case and RSS by hand (FreeCAD Spreadsheet)
+Full step-by-step guide: [day2-hand-calc.md](day2-hand-calc.md)
 - WC: gap_nom = Σ(sign·nominal); WC tolerance = Σ|tol|.
 - RSS: √Σ tol², assuming each tolerance = ±3σ (centred, normal). Note that assumption in the README.
 - Modified RSS: × 1.5 (Bender factor) as a pragmatic middle ground; explain when you'd use it.
@@ -48,17 +50,20 @@ S3 brings in GD&T: convert the position tolerance to an equivalent ± radial val
 - *Creo/Inventor map:* Creo has EZtolerance/CETOL and Inventor has the Tolerance Analysis add-in. Here you build the equivalent yourself, which is the point of the portfolio piece.
 
 ### Day 3 — Monte Carlo in Python
+Full step-by-step guide: [day3-monte-carlo.md](day3-monte-carlo.md)
 - `stackup.py`: read the CSV → sample each dimension (normal from Cpk, uniform, or a shifted mean) → compute the gap → stats (mean, σ, min/max, % < 0 → ppm).
 - 100k–1M samples with numpy (vectorised, no loops).
 - Plots: a histogram with the LSL/USL lines, and a contribution bar chart (σᵢ²/σ²_total for RSS, or correlation²) per input.
 - Run it from the FreeCAD Python console *and* from the command line (`freecadcmd` / plain Python), the first step toward M7 automation.
 
 ### Day 4 — Close the loop with the CAD model
+Full step-by-step guide: [day4-model-check.md](day4-model-check.md)
 - Make the M2 driving dimensions spreadsheet-aliased (already planned in M2's `valve-params`).
 - Script: set every dimension to its worst-case-min (then max) limit → `doc.recompute()` → measure the gap with `shape1.distToShape(shape2)[0]` → compare with the WC number.
 - Anything that doesn't match means a dimension is missing from the loop. That is the real lesson; log it.
 
 ### Day 5 — Decide, document, publish
+Full step-by-step guide: [day5-decide-publish.md](day5-decide-publish.md)
 - For each stack, state pass/fail, the predicted ppm, and the cheapest fix (loosen what doesn't matter, tighten the top contributor).
 - Re-run with the revised tolerance and show before/after.
 - Update the M2 detail drawings if a tolerance changed (keep the drawings and the analysis in sync), then re-export the PDFs.

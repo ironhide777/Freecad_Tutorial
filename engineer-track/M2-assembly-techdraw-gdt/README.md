@@ -48,10 +48,12 @@ Full step-by-step guide: [day1-parts-and-skeleton.md](day1-parts-and-skeleton.md
 - *Creo/Inventor map:* Spreadsheet aliases ≈ Creo Relations/Parameters ≈ Inventor Parameters (fx).
 
 ### Day 2 — Remaining parts
+Full step-by-step guide: [day2-remaining-parts.md](day2-remaining-parts.md)
 - Wedge, stem, handwheel, gland, gasket. Install **Fasteners** for the studs/nuts.
 - Check: every part is one Body with a clean tree and named features.
 
 ### Day 3 — Assembly workbench
+Full step-by-step guide: [day3-assembly.md](day3-assembly.md)
 - **Assembly → New Assembly**, then **Insert Component** (the first part becomes grounded) or drag parts in and use **Toggle Grounded** on the Body.
 - Joints: Fixed (bonnet to body, gasket), Cylindrical (stem in bonnet), Slider (wedge in body), **Screw Joint** (stem rotation → wedge travel; set the pitch from the stem thread), Revolute (handwheel on stem).
 - Set Slider min/max limits = full stroke.
@@ -60,11 +62,13 @@ Full step-by-step guide: [day1-parts-and-skeleton.md](day1-parts-and-skeleton.md
 - **Known gotchas:** a long joint chain may need you to drag parts near the solution first; watch for redundant DOF (use Cylindrical instead of Slider when the chain is already constrained).
 
 ### Day 4 — Exploded view, BOM, interference
+Full step-by-step guide: [day4-exploded-bom-interference.md](day4-exploded-bom-interference.md)
 - **Assembly → Exploded View**: one step per part along the stem axis.
 - **Assembly → Bill of Materials**: columns Index, Name, Quantity, File; add Material/Part No. as custom columns; export CSV.
 - Interference: **Part → Check Geometry** plus a Boolean **Common** between mating parts (FreeCAD has no one-click interference check like Creo's Global Interference).
 
 ### Day 5 — TechDraw: GA and details
+Full step-by-step guide: [day5-techdraw.md](day5-techdraw.md)
 - Template: an ANSI B (or ISO A3) landscape template; fill the title block through its editable fields.
 - GA: Projection Group (front, top, iso), a **Section View** through the stem axis, **Balloons** linked to the BOM index, BOM shown with a **Spreadsheet View** (or the Assembly BOM's spreadsheet).
 - Details: body, stem and wedge, each with sections and a **Detail View** of the seat.
@@ -72,6 +76,7 @@ Full step-by-step guide: [day1-parts-and-skeleton.md](day1-parts-and-skeleton.md
 - Export PDF + DXF.
 
 ### Day 6 — GD&T to ASME Y14.5-2018
+Full step-by-step guide: [day6-gdt.md](day6-gdt.md)
 - FreeCAD 1.1 has **no native feature control frame tool**. Two routes; document both in your log:
   1. **Built-in workaround:** the Balloon tool with Shape = Rectangle for FCFs and Shape = Square + Filled Triangle end for datum symbols. Insert symbols with **TechDraw → Attributes/Modifications → Customize Format Label**; `|` separates FCF cells.
   2. **Addon:** try the *Templater* workbench (Tolerance Frame tool) and compare the output.
