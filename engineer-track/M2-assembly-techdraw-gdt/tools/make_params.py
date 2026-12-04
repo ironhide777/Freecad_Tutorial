@@ -1,12 +1,13 @@
 """Create the 'Params' spreadsheet in the active document from valve-params.csv.
-Run in the FreeCAD Python console:  exec(open('/path/to/tools/make_params.py').read())
+Run in the FreeCAD Python console:
+    CSV_PATH = r'/path/to/valve-params.csv'; exec(open('/path/to/tools/make_params.py').read())
 Or headless: freecadcmd tools/make_params.py  (creates gate-valve.FCStd next to the CSV)
 """
 import csv, os
 import FreeCAD as App
 
 here = os.path.dirname(os.path.abspath(__file__)) if "__file__" in globals() else os.getcwd()
-csv_path = os.path.join(here, "..", "valve-params.csv")
+csv_path = globals().get("CSV_PATH") or os.path.join(here, "..", "valve-params.csv")
 
 doc = App.ActiveDocument or App.newDocument("gate_valve")
 sheet = doc.getObject("Params") or doc.addObject("Spreadsheet::Sheet", "Params")
