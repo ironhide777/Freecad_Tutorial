@@ -1,0 +1,8 @@
+# EXAMPLE ONLY - placeholder numbers to show the format. Replace with your M2 drawing limits.
+# sign: +1 or -1 around the loop. tol_plus/tol_minus: positive numbers (mm).
+# distribution: normal | uniform. cpk: used for normal (1.0 = tolerance is +/-3 sigma). shift: mean shift (mm), optional.
+name,sign,nominal,tol_plus,tol_minus,distribution,cpk,shift
+body_seat_to_bonnet_face,+1,120.00,0.10,0.10,normal,1.0,0
+bonnet_face_to_stem_nut_seat,-1,45.00,0.05,0.05,normal,1.0,0
+stem_thread_to_collar,-1,60.00,0.08,0.08,normal,1.33,0
+wedge_tslot_to_seat_face,-1,14.50,0.05,0.00,uniform,1.0,0
