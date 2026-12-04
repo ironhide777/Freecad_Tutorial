@@ -17,6 +17,7 @@
 2. New document → save as `gate-valve.FCStd` in this folder.
 3. In the Python console (View → Panels → Python console), run:
    ```python
+   CSV_PATH = r"<repo>/engineer-track/M2-assembly-techdraw-gdt/valve-params.csv"
    exec(open(r"<repo>/engineer-track/M2-assembly-techdraw-gdt/tools/make_params.py").read())
    ```
    This creates the `Params` spreadsheet with an alias on every value cell (`bore_d`, `ftf`, `fl_od`…), with units.
