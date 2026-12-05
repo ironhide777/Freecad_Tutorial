@@ -1,0 +1,7 @@
+case,quantity,fea,hand,error_pct,nodes
+cantilever,tip deflection [mm],1.866,1.86,+0.30,28069
+cantilever,sigma_x mid-span top [MPa],46.79,46.88,-0.18,28069
+lame,hoop stress at bore [MPa],22.84,22.82,+0.10,18885
+modal,1st bending frequency [Hz],67.01,66.84,+0.25,28220
+buckling,critical load [N],2701,2699,+0.09,8642
+fin,tip temperature [K],329.9,329.9,+0.01,8988

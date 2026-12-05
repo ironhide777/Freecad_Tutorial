@@ -1,0 +1,11 @@
+name,value,unit,note
+shell_id,600,mm,PLACEHOLDER design choice (not from a code table)
+shell_t,12,mm,PLACEHOLDER
+shell_half_len,600,mm,model half length from nozzle axis; keep > 2.5*sqrt(R*t) so the end does not disturb the junction
+nozzle_id,150,mm,PLACEHOLDER
+nozzle_t,10,mm,PLACEHOLDER
+nozzle_proj,500,mm,height of nozzle top above shell axis (must be > shell OD/2)
+fillet_r,8,mm,outer weld fillet at the junction (0 = sharp corner)
+pressure,2,MPa,design pressure for this study (choose your own)
+mesh_far,16,mm,max element size
+mesh_junction,4,mm,element size near the junction
