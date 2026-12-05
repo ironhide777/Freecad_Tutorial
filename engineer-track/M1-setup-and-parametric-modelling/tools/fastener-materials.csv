@@ -1,0 +1,7 @@
+material,density_kg_m3,E_GPa,yield_ksi,tensile_ksi,use,note
+SAE J429 Grade 5,7850,200,92,120,general machinery,typical minimums for sizes up to 1 in - verify against the spec for your size
+SAE J429 Grade 8,7850,200,130,150,high-strength machinery,typical minimums - verify
+ASTM A193 B7,7850,200,105,125,flange bolting (high temp),typical minimums up to 2-1/2 in - verify
+ASTM A320 L7,7850,200,105,125,flange bolting (low temp),typical minimums up to 2-1/2 in - verify
+ASTM A193 B8M Class 1,8000,193,30,75,corrosive service (316 SS),typical minimums - verify
+ASTM A453 Grade 660,7940,201,85,130,high temp / high strength SS,typical minimums - verify
