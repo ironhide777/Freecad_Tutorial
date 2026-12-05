@@ -35,3 +35,9 @@ Anyone interested in learning, contributing, or supporting this effort is warmly
    - M8 Building your own workbench
 
 Follow them in order, or jump to Part 2 if you already use another CAD tool.
+
+## Study online (no GitHub account needed)
+
+Read everything as a website: **https://ironhide777.github.io/Freecad_Tutorial/**
+
+The site is built from the Markdown in this repo by `site/build.py` and published automatically on every push to `main`. Edit the `.md` files, never the generated site.

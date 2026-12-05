@@ -15,7 +15,7 @@ Every milestone ends with a publishable project: model files (`.FCStd` + `.step`
 
 | # | Milestone | Weeks | Project | Skill shown | Status |
 |---|-----------|-------|---------|-------------|--------|
-| M1 | Setup + Sketcher + Part Design + parameters | 1–2 | ASME B16.5 weld-neck flange family driven by a table | Parametric design intent | In progress |
+| M1 | Setup + Sketcher + Part Design + parameters | 1–2 | [ASME B16.5 weld-neck flange family driven by a table](M1-setup-and-parametric-modelling/README.md) | Parametric design intent | In progress |
 | M2 | Assembly + TechDraw + GD&T | 3 | [Gate valve assembly, drawing pack, BOM](M2-assembly-techdraw-gdt/README.md) | Documentation, ASME Y14.5 | Planned |
 | M3 | Tolerance stack-up | 4 | [Valve stack-ups: worst case, RSS, Monte Carlo in Python](M3-tolerance-stack-up/README.md) | Stack-up analysis | Planned |
 | M4 | FEA (FEM workbench, CalculiX) | 5–6 | Pressure vessel nozzle, SCARA arm link, heatsink | FEA with verification | — |

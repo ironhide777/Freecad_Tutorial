@@ -1,2 +1,3 @@
 # local licensed standard data - never commit
 *.local.csv
+_site/
