@@ -43,7 +43,7 @@ Full step-by-step guide: [partC-part-design.md](partC-part-design.md)
 
 ## Part D — Parameters and families (days 7–9)
 Full step-by-step guide: [partD-parameters-families.md](partD-parameters-families.md)
-Extra: [inch hex bolt with size, thread series, length and material drop-downs](partD-extra-inch-fastener.md)
+Extra: [inch hex bolt with size, thread series, length and material drop-downs](partD2-inch-fastener.md)
 - VarSet vs Spreadsheet: when to use each.
 - Aliases and expressions (`<<Params>>.OD`).
 - Spreadsheet **Configuration table**: one row per variant, switch with a single property.
