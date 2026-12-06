@@ -1,0 +1,15 @@
+name,value,unit,note
+base_a,60,mm,square base side (PLACEHOLDER design choice)
+base_t,5,mm,base thickness
+n_pins,6,,pins per row (n x n array)
+pitch,10,mm,pin centre spacing
+pin_d,4,mm,pin diameter
+pin_h,25,mm,pin height above the base (baseline; the sweep also runs 15 and 35)
+power,5,W,heat into the whole heatsink (PLACEHOLDER: your component's dissipation)
+patch_a,10,mm,square heat-input patch at the base centre (component footprint)
+h,40,W/m^2/K,film coefficient on all air-side faces (PLACEHOLDER: light fan; M5 CFD checks it)
+T_amb,25,degC,ambient air
+k,167,W/m/K,Al 6061-T6 thermal conductivity (datasheet)
+cp,896,J/kg/K,Al 6061-T6
+rho,2700,kg/m^3,Al 6061-T6
+mesh,2,mm,Gmsh max element size (tet10)

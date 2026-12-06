@@ -1,0 +1,15 @@
+case,quantity,fea,hand,error_pct
+static payload,elbow bore deflection (down) [mm],0.1485,0.1349,+10.1
+static payload,sigma_x top fibre x=90 [MPa],3.953,3.955,-0.1
+static payload,peak von Mises [MPa],6.646,,
+static payload+gravity,elbow bore deflection (down) [mm],0.156,,
+static payload+gravity,peak von Mises [MPa],7.107,,
+static payload+gravity,safety factor on yield,38.83,,
+modal (with payload),"hand f, vertical (out-of-plane) bending [Hz]",,58.58,
+modal (with payload),"hand f, in-plane bending [Hz]",,172.4,
+modal (with payload),mode 1 [Hz] vertical bending,55.37,,
+modal (with payload),mode 2 [Hz] in-plane bending,125.5,,
+modal (with payload),mode 3 [Hz] torsion,624.2,,
+modal (with payload),mode 4 [Hz] vertical bending,952.6,,
+modal (with payload),mode 5 [Hz] axial,1211,,
+modal (with payload),mode 6 [Hz] in-plane bending,1288,,

@@ -1,0 +1,13 @@
+# S3 - Stem radial clearance in the bonnet guide bore, position at MMC treated WITH the full bonus added as an independent tolerance (pessimistic, for comparison only).
+# All values are RADII (half of diameter values). PLACEHOLDER numbers, consistent with M2 stem_d = 20 mm.
+# Requirement: radial clearance > 0 at worst case -> LSL = 0.0
+# Drawing callouts assumed (PLACEHOLDER, write your own on the M2 details; no ISO 286 table values are copied here):
+#   bonnet guide bore  dia 20.14 +0.05/0      position dia 0.06 (M) | A | B   (MMC = 20.14, LMC = 20.19)
+#   stem               dia 20.00 0/-0.04      circular runout 0.02 to its own axis
+#   bonnet register in body recess: max diametral clearance 0.04 -> axis float +/-0.02
+name,sign,nominal,tol_plus,tol_minus,distribution,cpk,shift,source
+bonnet_bore_r,+1,10.070,0.025,0.000,normal,1.0,0,bore dia 20.14 +0.05/0 halved (PLACEHOLDER)
+stem_r,-1,10.000,0.000,0.020,normal,1.33,0,stem dia 20.00 0/-0.04 halved (M2 stem_d = 20; tol PLACEHOLDER)
+bore_position,-1,0.000,0.055,0.055,normal,1.0,0,position 0.06 + max bonus 0.05 (LMC - MMC) = dia 0.11 -> +/-0.055 radial; bonus counted as if independent of bore size
+register_float,-1,0.000,0.020,0.020,uniform,1.0,0,bonnet spigot in body recess; max diametral clearance 0.04 (PLACEHOLDER)
+stem_runout,-1,0.000,0.010,0.010,normal,1.0,0,circular runout 0.02 FIM -> axis offset +/-0.01 (PLACEHOLDER)

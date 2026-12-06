@@ -1,0 +1,12 @@
+Stack S3  (nominal gap 0.0700, mean 0.0925)
+  spec: LSL=0.0  USL=None
+  Worst case : 0.0100 .. 0.1750  (+/-0.0825)
+  RSS        : 0.0518 .. 0.1332  (+/-0.0407)
+  MRSS (1.5) : 0.0315 .. 0.1535  (+/-0.0610)
+  Monte Carlo: mean 0.0925, sigma 0.0164, range 0.0251 .. 0.1619, out of spec 0 ppm (n=1000000, seed=1)
+  Contribution:
+      49.7 %  register_float
+      37.3 %  bore_position
+       6.5 %  bonnet_bore_r
+       4.1 %  stem_runout
+       2.3 %  stem_r

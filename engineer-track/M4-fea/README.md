@@ -31,8 +31,21 @@
 | Column 10×10×400, fixed-free | critical load (Euler) | 2701 N | 2699 N | +0.09 % |
 | Pin fin Ø10×100, h = 25 W/m²K | tip temperature | 329.9 K | 329.9 K | +0.01 % |
 | Shell + nozzle (placeholder dims, 2 MPa) | far-field hoop / axial | 51.5 / 24.7 MPa | 51.0 / 24.5 MPa | +1.0 / +0.8 % |
+| Nozzle SCL far field (Day 4) | hoop / axial membrane (linearised) | 50.02 / 24.59 MPa | p·ri/t 50.0 / 24.51 MPa | +0.04 / +0.3 % |
+| Nozzle SCL beside nozzle (Day 4) | hoop membrane / M+B inside; SCF from peak | 95.5 / 97.8 MPa; 3.35 | – | GUI *Stress Linearization Plot* **not verified** (headless script only) |
+| SCARA link, 58.9 N + gravity (Day 5) | σx flange top, x = 90 (payload only) | 3.953 MPa | 3.955 MPa | −0.1 % |
+| | elbow bore deflection (payload only) | 0.1485 mm | 0.1349 mm (stepped beam) | +10.1 % (eyes + clamp idealisation) |
+| | peak von Mises, payload + gravity | 7.11 MPa (SF 38.8) | – | – |
+| SCARA link + 3 kg, modal | mode 1 vertical / mode 2 in-plane / mode 3 torsion | 55.4 / 125.5 / 624 Hz | 58.6 / 172 Hz (Rayleigh) | −5.5 / −27 % (in-plane: windows) |
+| Valve stem Ø15.5 × 263, K 0.7 (Day 6) | buckling load | 162.6 kN | Euler 165.4 kN (K = 0.6992) | −1.7 % (shear); Johnson **74.0 kN governs** |
+| | SF vs 3.1 kN required / 14.2 kN handwheel | – | 23.8 / 5.2 (Johnson) | yield 450 MPa placeholder |
+| Pin-fin heatsink ¼, 5 W, h 40 (Day 7) | fin efficiency, pin nearest source | 0.9485 | 0.9493 (tanh mLc / mLc) | −0.1 % |
+| | energy balance | 1.2425 W out | 1.25 W in | −0.6 % (= facet-area error −0.62 %) |
+| | T max, pin 15 / 25 / 35 mm | 37.95 / 35.07 / 33.54 °C | lumped base 35.9 / 33.1 / 31.5 °C | FEA +1.7 K (spreading) |
+| | T max at h −30 % / +30 % | 38.40 / 33.27 °C | – | – |
 
 The solid deflects 0.3 % more than beam theory because it includes shear deformation; that is expected.
+Days 5–7 numbers: answer-key scripts run headless on 1.1.4 on 2026-12-06 (CSV files in `results/`). Mesh checks: stem factor 52.66 / 52.36 / 52.24 at 4 / 2.5 / 1.5 mm; heatsink T max 35.07 °C at both 3 and 2 mm.
 
 ---
 
@@ -55,15 +68,26 @@ The solid deflects 0.3 % more than beam theory because it includes shear deforma
 
 ```
 M4-fea/
-  README.md                this plan + verified numbers
-  fem_verify.py            5 verification cases (static, Lamé, modal, buckling, thermal)
-  convergence.py           mesh convergence on the cantilever
-  nozzle-params.csv        placeholder shell/nozzle dimensions and load
-  tools/make_nozzle.py     answer key: builds and (optionally) solves the nozzle model
-  nozzle.FCStd             set-up only (geometry, constraints, mesh settings), made by the script
-  results/                 verification.csv, convergence.csv, your images and reports
+  README.md                   this plan + verified numbers
+  day1 … day8-*.md            day guides, each with a Procedure section
+  fem_verify.py               5 verification cases (static, Lamé, modal, buckling, thermal)
+  convergence.py              mesh convergence on the cantilever
+  nozzle-params.csv           placeholder shell/nozzle dimensions and load
+  scara-params.csv            placeholder SCARA link, payload, Al 6061-T6
+  stem-params.csv             M2 stem (Tr20x4 root), thrust terms, placeholder yield
+  heatsink-params.csv         placeholder pin-fin heatsink, power, h, Al 6061-T6
+  tools/make_nozzle.py        answer key: builds and (SOLVE=True) solves the nozzle
+  tools/nozzle_linearize.py   headless stress linearisation along 3 SCLs (needs nozzle-solved.FCStd)
+  tools/make_scara_link.py    answer key: SCARA link static (payload + gravity) and modal (3 kg slug)
+  tools/make_stem_buckling.py answer key: stem buckling vs Euler / Johnson, thrust and safety factors
+  tools/make_heatsink.py      answer key: quarter heatsink + pin height / h study
+  nozzle.FCStd, scara-link.FCStd, scara-link-modal.FCStd, stem-buckling.FCStd, heatsink.FCStd
+                              set-ups only (geometry, constraints, mesh settings), made by the scripts
+  results/                    verification.csv, convergence.csv, nozzle-linearization.csv,
+                              scara-link.csv, stem-buckling.csv, heatsink.csv, your images and reports
 ```
-`*-solved.FCStd` files (mesh + results, tens of MB) are git-ignored. Re-solve them locally.
+`*-solved.FCStd` files (mesh + results, 20–30 MB) are git-ignored. Re-solve them locally.
+Run any script from the FreeCAD Python console: `M4_DIR = r"...\M4-fea"; SOLVE = True; exec(open(M4_DIR + r"\tools\make_heatsink.py").read())`, or headless with `freecadcmd -c "..."`.
 
 ## Creo / Inventor map
 

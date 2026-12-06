@@ -1,0 +1,18 @@
+name,value,unit,note
+link_L,300,mm,bore centre to bore centre (PLACEHOLDER design choice)
+link_w,60,mm,width in the plane of motion (Y)
+link_t,25,mm,thickness (Z = vertical)
+bore1_d,35,mm,shoulder bearing bore (fixed end)
+bore2_d,30,mm,elbow bearing bore (load end)
+win_len,90,mm,length of each lightening window (through)
+win_w,30,mm,width of each window (leaves two 15 mm flanges)
+win_r,8,mm,corner radius of the windows
+win1_x,45,mm,start of window 1 from the shoulder bore centre
+win2_x,165,mm,start of window 2
+payload_kg,3,kg,payload + forearm + elbow motor at the elbow (PLACEHOLDER)
+dyn_factor,2,,dynamic factor on the payload weight (acceleration allowance; assumption)
+E,68900,MPa,Al 6061-T6 (MatWeb / ASM datasheet)
+nu,0.33,,Al 6061-T6
+rho,2700,kg/m^3,Al 6061-T6
+yield,276,MPa,Al 6061-T6 minimum-typical yield (datasheet; use your supplier cert)
+mesh,4,mm,Gmsh max element size (tet10)

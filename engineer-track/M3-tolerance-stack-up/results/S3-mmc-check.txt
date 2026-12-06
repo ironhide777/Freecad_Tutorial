@@ -1,0 +1,12 @@
+S3 MMC bonus check (PLACEHOLDER values, n=1000000, seed 1)
+  Bore virtual condition VC = MMC - t = 20.14 - 0.06 = 20.08 mm
+  True worst-case clearance with MMC = VC/2 - stem_max/2 - float - runout = 0.0100 mm
+  Max bonus = LMC - MMC = 0.05 mm -> position zone grows from dia 0.06 to dia 0.11
+  Example: bore measured 20.17 -> bonus 0.03 -> allowed position dia 0.09 (radial 0.045)
+           inner boundary radius = 20.17/2 - 0.045 = 10.040 = VC/2 (never below it)
+
+  rule          accepted   scrap ppm   min clearance of accepted   clearance<=0 ppm (accepted)
+  all made       100.0000 %          0       0.0251 mm                  0.0
+  RFS (no bonus)  99.4465 %       5535       0.0300 mm                  0.0
+  MMC (bonus)     99.7088 %       2912       0.0260 mm                  0.0
+  Extra parts the bonus saves: 2623 ppm of production, with no part below 0.0100 mm clearance

@@ -121,25 +121,25 @@ class Stack:
         return out
 
     # ---------- output ----------
-    def report(self, n=200_000):
-        wc, rs, mr, mc = self.worst_case(), self.rss(), self.rss(1.5), self.monte_carlo(n)
+    def report(self, n=200_000, seed=1):
+        wc, rs, mr, mc = self.worst_case(), self.rss(), self.rss(1.5), self.monte_carlo(n, seed)
         lines = [f"Stack {self.name}  (nominal gap {self.nominal:.4f}, mean {self.mean:.4f})",
                  f"  spec: LSL={self.lsl}  USL={self.usl}",
                  f"  Worst case : {wc['min']:.4f} .. {wc['max']:.4f}  (+/-{wc['tol']:.4f})",
                  f"  RSS        : {rs['min']:.4f} .. {rs['max']:.4f}  (+/-{rs['tol']:.4f})",
                  f"  MRSS (1.5) : {mr['min']:.4f} .. {mr['max']:.4f}  (+/-{mr['tol']:.4f})",
                  f"  Monte Carlo: mean {mc['mean']:.4f}, sigma {mc['sigma']:.4f}, "
-                 f"range {mc['min']:.4f} .. {mc['max']:.4f}, out of spec {mc['ppm_out']:.0f} ppm (n={n})",
+                 f"range {mc['min']:.4f} .. {mc['max']:.4f}, out of spec {mc['ppm_out']:.0f} ppm (n={n}, seed={seed})",
                  "  Contribution:"]
         for k, v in sorted(self.contributions().items(), key=lambda kv: -kv[1]):
             lines.append(f"    {v:6.1f} %  {k}")
         return "\n".join(lines)
 
-    def plot(self, prefix, n=200_000):
+    def plot(self, prefix, n=200_000, seed=1):
         import matplotlib
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
-        mc = self.monte_carlo(n)
+        mc = self.monte_carlo(n, seed)
         fig, ax = plt.subplots(figsize=(7, 4))
         ax.hist(mc["samples"], bins=100, color="#4a7bb7")
         for x, lab in ((self.lsl, "LSL"), (self.usl, "USL")):

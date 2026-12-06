@@ -1,0 +1,19 @@
+name,value,unit,note
+d_root,15.5,mm,minor (root) diameter of the Tr20x4 stem thread (M2 stem_d 20; check your thread standard)
+L,263,mm,stem nut to wedge at full close = ch_h + gasket_t + bonnet_h (M2 valve-params.csv)
+K,0.7,,effective length factor: stem nut end fixed / wedge end pinned (guided in the body)
+E,200000,MPa,stem steel (generic; use your material datasheet)
+nu,0.3,,
+yield,450,MPa,PLACEHOLDER yield strength (use your supplier cert / licensed material spec)
+p_design,2,MPa,PLACEHOLDER design pressure (same placeholder as the nozzle)
+seat_dm,56,mm,PLACEHOLDER mean seat diameter (bore_d + 6)
+mu_seat,0.3,,PLACEHOLDER disc-to-seat friction factor (assumption)
+stem_d,20,mm,stem major diameter (M2) - stem ejection area
+packing_F,1000,N,PLACEHOLDER packing friction (assumption; get it from the packing supplier)
+rim_F,400,N,PLACEHOLDER max operator rim force on the handwheel (assumption)
+hw_d,160,mm,handwheel diameter (M2)
+lead,4,mm,Tr20x4 lead (M2 stem_pitch)
+d_mean,18,mm,Tr20x4 mean (pitch) diameter = d - P/2
+thread_half_angle,15,deg,trapezoidal thread flank half-angle
+mu_thread,0.17,,PLACEHOLDER stem-nut thread friction (assumption; collar friction ignored)
+mesh,2.5,mm,Gmsh max element size (tet10)

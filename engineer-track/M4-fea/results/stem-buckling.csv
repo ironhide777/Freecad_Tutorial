@@ -1,0 +1,12 @@
+quantity,value,compare,error_pct
+closing thrust required (seat+ejection+packing) [N],3106,,
+max thrust from handwheel (power screw) [N],1.423e+04,,
+slenderness KL/r [-],47.51,,
+Euler/Johnson transition Cc [-],93.66,,
+buckling factor 1 [-],52.36,,
+Pcr FEA = factor x thrust vs Euler K=0.7 [N],1.626e+05,1.65e+05,-1.43
+Pcr FEA vs Euler exact K=0.6992 [N],1.626e+05,1.654e+05,-1.66
+Pcr Johnson [N],7.399e+04,,
+SF = Pcr governing / required thrust [-],23.82,,
+SF = Pcr governing / handwheel thrust [-],5.199,,
+SF FEA-only / handwheel thrust (unconservative) [-],11.43,,

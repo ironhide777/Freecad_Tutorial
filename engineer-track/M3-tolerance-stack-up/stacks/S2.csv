@@ -1,0 +1,11 @@
+# S2 - Gland follower travel left after initial packing tightening. PLACEHOLDER numbers, consistent with M2 valve-params.csv.
+# Gap = (packing stack height + gland spigot length) - stuffing box depth = gap between gland flange underside and bonnet top.
+# Requirement (PLACEHOLDER, set from your packing supplier's re-tightening allowance): gap >= 3.0 mm  -> LSL = 3.0
+# Packing: 3 square rings, section (sb_d - stem_d)/2 = (36 - 20)/2 = 8 mm; installed height 8.0 mm each (PLACEHOLDER, supplier data).
+# sign: +1 or -1 around the loop. tol_plus/tol_minus: positive numbers (mm). distribution: normal | uniform. cpk: for normal. shift: mean shift (mm).
+name,sign,nominal,tol_plus,tol_minus,distribution,cpk,shift,source
+packing_ring_1_h,+1,8.00,0.25,0.25,uniform,1.0,0,PLACEHOLDER - packing supplier installed height (bought-in -> uniform)
+packing_ring_2_h,+1,8.00,0.25,0.25,uniform,1.0,0,PLACEHOLDER - packing supplier installed height
+packing_ring_3_h,+1,8.00,0.25,0.25,uniform,1.0,0,PLACEHOLDER - packing supplier installed height
+gland_spigot_l,+1,20.00,0.10,0.10,normal,1.0,0,M2 Params gland_l = 20; tolerance PLACEHOLDER (gland detail drawing)
+stuffing_box_depth,-1,40.00,0.20,0.00,normal,1.33,0,M2 Params sb_depth = 40; tolerance PLACEHOLDER (bonnet detail drawing)

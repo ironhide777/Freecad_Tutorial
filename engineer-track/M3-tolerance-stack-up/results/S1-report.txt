@@ -3,7 +3,7 @@ Stack S1  (nominal gap 0.5000, mean 0.4750)
   Worst case : 0.2200 .. 0.7300  (+/-0.2550)
   RSS        : 0.3353 .. 0.6147  (+/-0.1397)
   MRSS (1.5) : 0.2654 .. 0.6846  (+/-0.2096)
-  Monte Carlo: mean 0.4749, sigma 0.0447, range 0.2551 .. 0.6787, out of spec 0 ppm (n=200000)
+  Monte Carlo: mean 0.4749, sigma 0.0447, range 0.2689 .. 0.7018, out of spec 0 ppm (n=1000000, seed=1)
   Contribution:
       55.6 %  body_seat_to_bonnet_face
       20.1 %  stem_thread_to_collar

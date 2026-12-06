@@ -1,0 +1,6 @@
+model_check.py on m3-proxy.FCStd
+S2 WC min: model 2.9500 mm | stackup.py 2.9500 mm | MATCH
+S2 WC max: model 4.8500 mm | stackup.py 4.8500 mm | MATCH
+S2 nominal (model restored): 4.0000 mm
+S3 WC min: model 0.0100 mm | stackup.py 0.0100 mm | MATCH
+S3 nominal (model restored): 0.0700 mm

@@ -1,0 +1,12 @@
+Stack S2  (nominal gap 4.0000, mean 3.9000)
+  spec: LSL=3.0  USL=None
+  Worst case : 2.9500 .. 4.8500  (+/-0.9500)
+  RSS        : 3.4445 .. 4.3555  (+/-0.4555)
+  MRSS (1.5) : 3.2167 .. 4.5833  (+/-0.6833)
+  Monte Carlo: mean 3.8999, sigma 0.2536, range 3.0895 .. 4.7429, out of spec 0 ppm (n=1000000, seed=1)
+  Contribution:
+      32.4 %  packing_ring_1_h
+      32.4 %  packing_ring_2_h
+      32.4 %  packing_ring_3_h
+       1.7 %  gland_spigot_l
+       1.0 %  stuffing_box_depth
