@@ -1,0 +1,10 @@
+alias,value,unit,source
+fluid,water 20 C,,assumption
+rho,998.2,kg/m^3,water at 20 C (any steam/water table)
+nu,1.004e-6,m^2/s,water at 20 C
+U_bulk,2.0,m/s,PLACEHOLDER - design velocity in the line (water lines are often sized for 1-3 m/s)
+cell,5,mm,mesh choice - background cell size (level 0); tap planes must fall on a cell face
+surf_level,1,,mesh choice - snappyHexMesh refinement level at the wall (5 mm / 2^1 = 2.5 mm)
+turb_I,0.05,,assumption - inlet turbulence intensity 5 %
+turb_L,0.07,,assumption - inlet mixing length = 0.07 x bore
+iters,1500,,solver - max SIMPLE iterations (stops earlier on residualControl 1e-4)

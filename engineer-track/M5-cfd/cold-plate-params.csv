@@ -1,0 +1,20 @@
+alias,value,unit,source
+n_channels,4,,PLACEHOLDER - straight parallel channels in the plate
+ch_w,6,mm,PLACEHOLDER - channel width (y)
+ch_h,3,mm,PLACEHOLDER - channel depth (z); aspect ratio h/w = 0.5
+ch_L,250,mm,PLACEHOLDER - heated channel length (x) = cell module length
+pitch,15,mm,PLACEHOLDER - channel centre pitch (FreeCAD plate model only)
+plate_t,6,mm,PLACEHOLDER - plate thickness (FreeCAD plate model only); channel floor 1.5 mm above the plate bottom
+Q_flow,0.5,L/min,PLACEHOLDER - total coolant flow (split equally between the channels)
+Q_heat,200,W,PLACEHOLDER - total heat load from the cells (split equally between the channels)
+T_in,25,C,PLACEHOLDER - coolant inlet temperature
+rho,997,kg/m^3,water at 25 C (any steam/water table)
+mu,8.9e-4,Pa s,water at 25 C
+cp,4180,J/(kg K),water at 25 C
+Pr,6.13,,water at 25 C (k = mu cp / Pr = 0.607 W/(m K))
+nx,250,,mesh choice - cells along the channel (1 mm)
+ny,12,,mesh choice - cells across the HALF width (0.25 mm)
+nz,12,,mesh choice - cells over the depth (0.25 mm)
+iters,3000,,solver - max SIMPLE iterations (stops earlier on residualControl)
+x_dp1,150,mm,post - start of the developed-flow pressure window (hydrodynamic Le ~ 0.05 Re Dh ~ 104 mm)
+x_dp2,240,mm,post - end of the developed-flow pressure window

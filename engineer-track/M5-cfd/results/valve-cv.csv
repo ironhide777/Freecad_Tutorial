@@ -1,0 +1,4 @@
+case,cells,iterations,converged,p_residual,Q_m3s,mass_imbalance,tap_area_ratio,dp_taps_Pa,V_bore_ms,Re,dp_hand_friction_Pa,f_cfd,f_haaland,dp_valve_Pa,K,Kv_m3h_bar,Cv_gpm_psi,Cv_over_Kv
+pipe,24120,376,True,4.0529e-08,0.0039119,-1.9428e-09,0.99621,439.52,1.9923,99219,424.45,0.018488,0.017854,,,,,
+open100,33161,1500,False,2.6653e-06,0.0039119,3.5226e-08,0.99643,633.02,1.9923,99219,,,,193.51,0.097677,320.01,369.97,1.1561
+open50,33295,1500,False,0.0003648,0.0039119,-5.7847e-05,0.99643,5670.8,1.9923,99219,,,,5231.3,2.6406,61.548,71.155,1.1561

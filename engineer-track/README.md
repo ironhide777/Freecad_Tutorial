@@ -19,7 +19,7 @@ Every milestone ends with a publishable project: model files (`.FCStd` + `.step`
 | M2 | Assembly + TechDraw + GD&T | 3 | [Gate valve assembly, drawing pack, BOM](M2-assembly-techdraw-gdt/README.md) | Documentation, ASME Y14.5 | Guides ready |
 | M3 | Tolerance stack-up | 4 | [Valve stack-ups: worst case, RSS, Monte Carlo in Python](M3-tolerance-stack-up/README.md) | Stack-up analysis | Procedures + verified numbers |
 | M4 | FEA (FEM workbench, CalculiX) | 5–6 | [Shell nozzle, SCARA link, valve stem buckling, heatsink](M4-fea/README.md) | FEA with verification | Procedures + verified numbers |
-| M5 | CFD (CfdOF + OpenFOAM) | 7–8 | Valve Cv study, EV battery cold plate | CFD for design decisions | — |
+| M5 | CFD (CfdOF + OpenFOAM) | 7–8 | [Pipe verification, valve Cv study, EV battery cold plate](M5-cfd/README.md) | CFD for design decisions | Procedures + verified numbers |
 | M6 | Multibody motion | 9 | SCARA arm reach and torque study | Mechanisms, robotics | — |
 | M7 | Python API and automation | 10–11 | Flange configurator: parts, drawings, BOM, STEP from a table | Design automation | — |
 | M8 | Custom workbench | 12–14 | Tolerance Stack-up workbench for the Addon Manager | Custom tool development | — |

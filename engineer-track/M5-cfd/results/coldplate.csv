@@ -1,0 +1,23 @@
+quantity,cfd,reference,error,note
+mesh cells (half channel),36000,,,250x12x12 blockMesh
+SIMPLE iterations,223,,,"converged (residualControl met); final initial residuals Ux 4.7e-09, Uy 8.6e-08, Uz 8.1e-08, h 1.1e-08, p_rgh 8.9e-09"
+"Re (Dh = 4.0 mm, U = 0.1157 m/s)",518.6,,,"hand, per channel"
+heat flux on floor q [W/m2],33333.3,,,Q_channel / (w L)
+mass flow per channel [kg/s] (inlet / outlet),2.0771e-03 / 2.0771e-03,2.0771e-03,+0.00 %,2 x half model
+outlet bulk T [C],30.759,30.759,,mass-flow weighted on outlet patch
+bulk dT [K],5.759,5.759,-0.00 %,hand Q = m_dot cp dT
+heat absorbed per channel [W],50.00,50.00,-0.00 %,energy balance
+developed dp/dx [Pa/m] (x 150-240 mm),198.02,200.20,-1.09 %,area-averaged p on two planes
+Darcy f*Re (aspect 0.5),61.51,62.19,-1.09 %,exact series; Shah & London fit 62.23
+inlet-outlet static dp per channel [Pa],57.33,50.05,,reference = developed gradient x L (entrance adds extra)
+max heated-floor T [C],81.382,,,"at x = 249.5 mm, y = 0.125 mm (floor/side-wall corner); fluid-only, no CHT"
+mean heated-floor T [C],60.747,,,area-weighted
+floor T at outlet end [C] (row mean / channel centre),73.559 / 68.756,,,last 1 mm row
+max fluid cell T [C],74.516,,,cell centres
+local h / Nu at outlet end,779 W/m2K / Nu 5.13,,,thermally developing: Le_t ~ 636 mm > L
+
+"mesh study (half channel, nx = 250)",cells,f*Re (error vs 62.19),max floor T [C],bulk dT [K]
+6 x 6 cross-section,9000,58.59 (-5.79 %),79.767,5.759
+12 x 12 cross-section,36000,61.51 (-1.09 %),81.382,5.759
+18 x 18 cross-section,81000,62.10 (-0.15 %),81.704,5.759
+"Richardson (p = 2, two finest) max floor T [C]",,,81.962,

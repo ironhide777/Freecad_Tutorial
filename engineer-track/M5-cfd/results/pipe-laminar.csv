@@ -1,0 +1,7 @@
+quantity,cfd,reference,error_pct,note
+Re,100.0,100.0,0,"U = 0.01 m/s, D = 0.01 m, nu = 1e-06 m2/s"
+cells,3000,,,"iterations 73, converged True"
+dp/dx developed [Pa/m] (rho*kinematic),3.19904,3.19424,0.15,"Hagen-Poiseuille 32 mu U / D^2, x = 0.6L..0.9L"
+Darcy f from wall shear,0.63463,0.64,-0.84,64/Re
+centreline u / U,1.9944,2.0,-0.28,at x = 0.9L
+developing length Le/D (99 % of u_c),5.75,6.0,-4.2,0.06 Re; Durst 2005 gives 5.77

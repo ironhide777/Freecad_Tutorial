@@ -1,0 +1,4 @@
+quantity,cfd,reference,error_pct,note
+"f from dp/dx, nr = 8 (3200 cells)",0.01989,0.02089,-4.78,"y+ 76.9, first-cell centre 0.312 mm, f(wall shear) 0.01943, iters 186"
+"f from dp/dx, nr = 16 (6400 cells)",0.01948,0.02089,-6.77,"y+ 38.3, first-cell centre 0.156 mm, f(wall shear) 0.01925, iters 244"
+"f from dp/dx, nr = 32 (12800 cells)",0.01817,0.02089,-13.04,"y+ 18.5, first-cell centre 0.078 mm, f(wall shear) 0.01805, iters 570"

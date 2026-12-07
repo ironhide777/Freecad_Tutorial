@@ -1,0 +1,8 @@
+quantity,cfd,reference,error_pct,note
+"dp/dx coarse (40x5, 200 cells) [Pa/m]",3.142024,3.19424,-1.635,"u_c/U 1.9493, Le/D 6.19, iters 68"
+"dp/dx medium (80x10, 800 cells) [Pa/m]",3.186861,3.19424,-0.231,"u_c/U 1.9846, Le/D 5.91, iters 70"
+"dp/dx fine (160x20, 3200 cells) [Pa/m]",3.199178,3.19424,0.155,"u_c/U 1.9942, Le/D 5.67, iters 72"
+% change medium->fine,0.385,< 1,,acceptance used in M5
+observed order p,1.86,2.0,,2nd-order schemes -> expect ~2
+GCI fine [%],0.182,,,"Roache, Fs = 1.25, r = 2"
+Richardson extrapolated dp/dx [Pa/m],3.194513,3.19424,0.009,vs exact HP

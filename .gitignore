@@ -3,3 +3,9 @@
 _site/
 *-solved.FCStd
 *.FCBak
+
+# M5 CFD: OpenFOAM run directories and outputs (re-run with tools/*.py)
+engineer-track/M5-cfd/cases/
+processor*/
+postProcessing/
+__pycache__/

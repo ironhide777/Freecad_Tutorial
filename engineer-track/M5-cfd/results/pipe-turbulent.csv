@@ -1,0 +1,9 @@
+quantity,cfd,reference,error_pct,note
+Re,50000.0,50000.0,0,"U = 5 m/s, D = 0.01 m, L/D = 100"
+cells,6400,,,"iterations 244, converged True; kOmegaSST + wall functions"
+Darcy f from dp/dx,0.01948,0.02089,-6.77,Colebrook smooth; x = 0.7L..0.95L
+Darcy f from wall shear,0.01925,0.02089,-7.86,Blasius 0.316/Re^0.25 = 0.02113
+dp/dx [Pa/m],24303.05,26067.3,-6.77,rho = 998.2
+"y+ first cell (developed, mean)",38.3,30-300,,min 38.3 max 38.3 (wall-function range)
+u_tau [m/s],0.2453,0.2555,-4.01,u_tau = U sqrt(f/8)
+centreline u / U,1.158,~1.2,,turbulent profile is flat (1/7 power law gives 1.22)

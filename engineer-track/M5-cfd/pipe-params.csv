@@ -1,0 +1,15 @@
+name,value,units,source
+D,0.01,m,assumption: 10 mm bore pipe (same as the CfdOF Day 1 test pipe)
+nu,1.0e-6,m2/s,water at ~20 C (assumption; check your fluid datasheet)
+rho,998.2,kg/m3,water at ~20 C (assumption)
+Re_lam,100,-,study plan (laminar check)
+L_lam,0.15,m,15 D; developing length ~6 D at Re 100
+nx_lam,150,cells,axial cells laminar
+nr_lam,20,cells,radial cells laminar
+Re_turb,50000,-,study plan (turbulent check)
+L_turb,1.0,m,100 D so the profile is developed before 0.7 L
+nx_turb,400,cells,axial cells turbulent
+nr_turb,16,cells,radial cells turbulent (sets first-cell y+ ~40)
+grade_turb,1.0,-,wall/axis cell ratio (1 = uniform)
+nx_conv,40,cells,coarse mesh axial (doubled twice)
+nr_conv,5,cells,coarse mesh radial (doubled twice)
